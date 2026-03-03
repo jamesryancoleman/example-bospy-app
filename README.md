@@ -4,7 +4,7 @@ How to build a bos app using a container image using the official bospy base ima
 # pre-work
 The easiest way to build an app from scratch is to fork this example repo.
 ``` bash
-git clone 
+git clone https://github.com/jamesryancoleman/example-bospy-app NEW_NAME
 ```
 
 This will put a folder structure like this in your current directory:
